@@ -104,7 +104,8 @@ All HSV thresholds and runtime settings live directly in `cloak.py` for quick ad
 - [ ] Add CLI flags (`--color`, `--camera`) via `argparse` for non-interactive launches
 - [ ] Add interactive HSV trackbar calibration mode for custom cloth colors
 - [ ] Support background re-capture hotkey (`r`) without restarting the script
-- [ ] Add `requirements.txt` and a `LICENSE` file
+- [ ] Add `requirements.txt`
+- [x] Add MIT `LICENSE` file
 
 ---
 
@@ -117,3 +118,9 @@ Contributions, bug reports, and HSV tuning improvements are welcome:
 3. Open a Pull Request describing what you changed and why.
 
 Found an edge case with lighting or camera indices? [Open an issue](https://github.com/Tusharisunique/Harrypotter/issues).
+
+---
+
+## License
+
+This project is open source and licensed under the [MIT License](LICENSE).
